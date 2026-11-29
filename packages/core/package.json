@@ -1,0 +1,17 @@
+{
+  "name": "@zodiacs/core",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.mjs", "require": "./dist/index.cjs" },
+    "./tokens": { "types": "./dist/tokens.d.ts", "import": "./dist/tokens.mjs", "require": "./dist/tokens.cjs" },
+    "./theme": { "types": "./dist/theme.d.ts", "import": "./dist/theme.mjs", "require": "./dist/theme.cjs" }
+  },
+  "scripts": { "build": "tsup", "dev": "tsup --watch", "typecheck": "tsc --noEmit", "test": "vitest run" },
+  "peerDependencies": { "react": ">=18.2.0", "react-dom": ">=18.2.0" },
+  "devDependencies": { "tsup": "^8.2.0", "typescript": "^5.6.0", "vitest": "^2.0.0", "@types/react": "^18.3.0", "@types/react-dom": "^18.3.0" },
+  "sideEffects": false
+}
