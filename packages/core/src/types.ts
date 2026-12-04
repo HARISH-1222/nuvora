@@ -1,5 +1,6 @@
 // packages/core/src/types.ts
 
+import type { ReactNode } from 'react'
 import type { PrimitiveTokens, SemanticTokens, SemanticTokenKey } from './tokens'
 import { BRAND_NAME, type Brand as BrandType } from './brand'
 
@@ -87,7 +88,7 @@ export type ThemeConfig = Record<ComponentKey, CVAConfig>
  * - themeConfig: Partial override of CVA configs (optional)
  */
 export interface ThemeProviderProps {
-  children: React.ReactNode
+  children: ReactNode
   theme?: Brand
   themeConfig?: Partial<ThemeConfig>
 }
