@@ -53,7 +53,7 @@ export type ComponentKey =
 
 /**
  * Shape of a CVA (class-variance-authority) config.
- * Matches what cva() returns: { base, variants, compoundVariants, defaultVariants }.
+ * Contains the recipe inputs used to build a class function.
  * Theme package creates these; ThemeProvider injects them; useTheme() consumes them.
  */
 export interface CVAConfig {
@@ -84,13 +84,11 @@ export type ThemeConfig = Record<ComponentKey, CVAConfig>
 
 /**
  * Props for ThemeProvider component.
- * - theme: Override brand for subtree (optional, defaults to ThemeManager global)
- * - themeConfig: Partial override of CVA configs (optional)
+ * - themeConfig: Recipes supplied by the application for this React subtree
  */
 export interface ThemeProviderProps {
   children: ReactNode
-  theme?: Brand
-  themeConfig?: Partial<ThemeConfig>
+  themeConfig: Partial<ThemeConfig>
 }
 
 // ============================================

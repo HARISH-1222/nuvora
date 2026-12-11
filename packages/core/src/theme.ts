@@ -1,6 +1,9 @@
 // packages/core/src/theme.ts
 
-import { BRAND_NAME, type Brand } from './types'
+import { createContext, createElement, useContext } from 'react'
+import { BRAND_NAME, type Brand, type ComponentKey, type CVAConfig, type ThemeConfig, type ThemeProviderProps } from './types'
+
+export type { ComponentKey, CVAConfig, ThemeConfig, ThemeProviderProps } from './types'
 
 // ============================================
 // PART 1: THEME MANAGER (Singleton)
@@ -70,3 +73,22 @@ class ThemeManager {
 
 /** Global singleton instance */
 export const themeManager = new ThemeManager()
+
+const ThemeContext = createContext<Partial<ThemeConfig> | null>(null)
+
+/** Make the application's component recipes available to its descendants. */
+export function ThemeProvider({ children, themeConfig }: ThemeProviderProps) {
+  return createElement(ThemeContext.Provider, { value: themeConfig }, children)
+}
+
+/** Read the requested recipe from the nearest ThemeProvider. */
+export function useTheme(componentKey: ComponentKey): CVAConfig {
+  const themeConfig = useContext(ThemeContext)
+  const recipe = themeConfig?.[componentKey]
+
+  if (!recipe) {
+    throw new Error(`No theme recipe for "${componentKey}". Supply it in ThemeProvider's themeConfig.`)
+  }
+
+  return recipe
+}
