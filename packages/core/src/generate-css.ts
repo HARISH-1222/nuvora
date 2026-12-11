@@ -14,6 +14,8 @@ export const stylesheet = [
   ...declarations(primitiveTokens.accent, cssVars.accent),
   ...declarations(primitiveTokens.neutral, cssVars.neutral),
   ...declarations(primitiveTokens.core, cssVars.core),
+  ...declarations(primitiveTokens.spacing, cssVars.spacing),
+  ...declarations(primitiveTokens.radius, cssVars.radius),
   ...declarations(semanticTokens, semanticCssVars),
   '}',
   '',

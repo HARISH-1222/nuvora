@@ -28,6 +28,23 @@ export const primitiveTokens = {
     l: '50%',      // Middle gray base
   } as const,
 
+  /** Shared spacing steps used by component themes. */
+  spacing: {
+    1: '0.25rem',
+    '1.5': '0.375rem',
+    2: '0.5rem',
+    3: '0.75rem',
+    4: '1rem',
+  },
+
+  /** Corner radii for controls, surfaces, and pill shapes. */
+  radius: {
+    md: 'calc(var(--zodiacs-radius-lg) - 2px)',
+    lg: '1rem',
+    '2xl': 'calc(var(--zodiacs-radius-lg) + 6px)',
+    pill: '999px',
+  },
+
   /** Spacing & typography scale — no color, just numbers */
   core: {
     base: '1rem',  // Base unit (16px)

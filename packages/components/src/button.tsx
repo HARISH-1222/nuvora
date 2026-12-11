@@ -1,7 +1,7 @@
 import { useTheme } from '@zodiacs/core/theme'
 import { forwardRef, type ComponentPropsWithoutRef } from 'react'
 
-export type ButtonVariant = 'primary'
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost'
 export type ButtonSize = 'sm' | 'md'
 
 export interface ButtonProps extends ComponentPropsWithoutRef<'button'> {

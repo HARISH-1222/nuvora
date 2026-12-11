@@ -4,7 +4,11 @@ export const ceibaTheme = {
   button: {
     base: 'zodiacs-ceiba-button',
     variants: {
-      variant: { primary: 'zodiacs-ceiba-button--primary' },
+      variant: {
+        primary: 'zodiacs-ceiba-button--primary',
+        secondary: 'zodiacs-ceiba-button--secondary',
+        ghost: 'zodiacs-ceiba-button--ghost',
+      },
       size: {
         sm: 'zodiacs-ceiba-button--sm',
         md: 'zodiacs-ceiba-button--md',

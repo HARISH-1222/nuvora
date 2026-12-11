@@ -1,10 +1,17 @@
+:root {
+  --ceiba-font-display: "Fraunces", "Georgia", serif;
+  --ceiba-font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --ceiba-focus-ring: oklch(0.55 0.06 148);
+}
+
 .zodiacs-ceiba-button {
+  --control-border-focus: var(--ceiba-focus-ring);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
+  gap: var(--zodiacs-space-2);
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--zodiacs-radius-pill);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -24,7 +31,6 @@
   --control-bg-primary-idle: oklch(0.33 0.045 150);
   --control-bg-primary-hover: oklch(0.29 0.045 150);
   --control-fg-primary-idle: oklch(0.985 0.006 90);
-  --control-border-focus: oklch(0.55 0.06 148);
   background-color: var(--control-bg-primary-idle);
   color: var(--control-fg-primary-idle);
 }
@@ -33,14 +39,39 @@
   background-color: var(--control-bg-primary-hover);
 }
 
+.zodiacs-ceiba-button--secondary {
+  --control-bg-secondary-idle: oklch(0.945 0.014 82);
+  --control-bg-secondary-hover: color-mix(in oklch, var(--control-bg-secondary-idle) 80%, transparent);
+  --control-fg-secondary-idle: oklch(0.33 0.045 150);
+  background-color: var(--control-bg-secondary-idle);
+  color: var(--control-fg-secondary-idle);
+}
+
+.zodiacs-ceiba-button--secondary:hover:not(:disabled) {
+  background-color: var(--control-bg-secondary-hover);
+}
+
+.zodiacs-ceiba-button--ghost {
+  --control-bg-tertiary-hover: oklch(0.925 0.026 128);
+  --control-fg-tertiary-idle: oklch(0.27 0.018 70);
+  --control-fg-tertiary-hover: oklch(0.3 0.04 148);
+  background-color: var(--control-bg-tertiary-idle);
+  color: var(--control-fg-tertiary-idle);
+}
+
+.zodiacs-ceiba-button--ghost:hover:not(:disabled) {
+  background-color: var(--control-bg-tertiary-hover);
+  color: var(--control-fg-tertiary-hover);
+}
+
 .zodiacs-ceiba-button--sm {
   min-height: 2rem;
-  padding: 0.25rem 0.75rem;
+  padding: var(--zodiacs-space-1) var(--zodiacs-space-3);
   font-size: 0.8125rem;
 }
 
 .zodiacs-ceiba-button--md {
   min-height: 2.5rem;
-  padding: 0.375rem 1rem;
+  padding: var(--zodiacs-space-1-5) var(--zodiacs-space-4);
   font-size: 0.875rem;
 }

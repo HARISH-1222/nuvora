@@ -26,6 +26,21 @@ export const cssVars = {
     l: '--neutral-l',
   },
 
+  spacing: {
+    1: '--zodiacs-space-1',
+    '1.5': '--zodiacs-space-1-5',
+    2: '--zodiacs-space-2',
+    3: '--zodiacs-space-3',
+    4: '--zodiacs-space-4',
+  },
+
+  radius: {
+    md: '--zodiacs-radius-md',
+    lg: '--zodiacs-radius-lg',
+    '2xl': '--zodiacs-radius-2xl',
+    pill: '--zodiacs-radius-pill',
+  },
+
   // Core (spacing, typography scale)
   core: {
     base: '--core-base',
