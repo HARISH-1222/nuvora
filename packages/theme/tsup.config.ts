@@ -7,5 +7,6 @@ export default defineConfig({
   splitting: false,
   sourcemap: true,
   clean: true,
+  publicDir: 'src/styles',
   external: ['react', 'react-dom', '@zodiacs/core', 'class-variance-authority'],
 })

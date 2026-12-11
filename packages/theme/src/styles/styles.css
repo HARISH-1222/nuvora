@@ -1,0 +1,46 @@
+.zodiacs-ceiba-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.zodiacs-ceiba-button:focus-visible {
+  outline: 2px solid var(--control-border-focus);
+  outline-offset: 2px;
+}
+
+.zodiacs-ceiba-button:disabled {
+  opacity: var(--control-opacity-disabled, 0.4);
+  cursor: not-allowed;
+}
+
+.zodiacs-ceiba-button--primary {
+  --control-bg-primary-idle: oklch(0.33 0.045 150);
+  --control-bg-primary-hover: oklch(0.29 0.045 150);
+  --control-fg-primary-idle: oklch(0.985 0.006 90);
+  --control-border-focus: oklch(0.55 0.06 148);
+  background-color: var(--control-bg-primary-idle);
+  color: var(--control-fg-primary-idle);
+}
+
+.zodiacs-ceiba-button--primary:hover:not(:disabled) {
+  background-color: var(--control-bg-primary-hover);
+}
+
+.zodiacs-ceiba-button--sm {
+  min-height: 2rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8125rem;
+}
+
+.zodiacs-ceiba-button--md {
+  min-height: 2.5rem;
+  padding: 0.375rem 1rem;
+  font-size: 0.875rem;
+}
