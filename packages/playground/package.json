@@ -1,8 +1,7 @@
 {
   "name": "@napook/playground",
   "license": "MIT",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.1.0",
   "description": "A local interactive catalog for the Zodiacs components.",
   "type": "module",
   "bin": {

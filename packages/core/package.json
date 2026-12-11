@@ -1,8 +1,8 @@
 {
   "name": "@napook/core",
   "license": "MIT",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.1.0",
+  "files": ["dist"],
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
