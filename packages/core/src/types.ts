@@ -42,6 +42,7 @@ export type ColorMode = 'light' | 'dark' | 'auto'
 export type ComponentKey =
   | 'button'
   | 'input'
+  | 'label'
   | 'dialog'
   | 'select'
   | 'tabs'

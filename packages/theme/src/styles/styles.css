@@ -75,3 +75,48 @@
   padding: var(--zodiacs-space-1-5) var(--zodiacs-space-4);
   font-size: 0.875rem;
 }
+
+.zodiacs-ceiba-label,
+.zodiacs-ceiba-input {
+  --fg-neutral-prominent: oklch(0.27 0.018 70);
+  color: var(--fg-neutral-prominent);
+}
+
+.zodiacs-ceiba-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.zodiacs-ceiba-input {
+  --bg-neutral-subtle: oklch(0.995 0.004 85);
+  --control-border-secondary-idle: oklch(0.9 0.018 80);
+  --fg-neutral-subtle: oklch(0.51 0.022 72);
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: var(--zodiacs-space-2) var(--zodiacs-space-4);
+  border: 1px solid var(--control-border-secondary-idle);
+  border-radius: var(--zodiacs-radius-2xl);
+  background-color: var(--bg-neutral-subtle);
+  font: inherit;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.zodiacs-ceiba-input::placeholder {
+  color: var(--fg-neutral-subtle);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.zodiacs-ceiba-input:focus {
+  outline: 2px solid var(--ceiba-focus-ring);
+  outline-offset: 2px;
+}
+
+.zodiacs-ceiba-input:disabled {
+  opacity: var(--control-opacity-disabled, 0.4);
+  cursor: not-allowed;
+}

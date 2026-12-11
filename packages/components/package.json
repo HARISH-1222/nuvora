@@ -25,6 +25,26 @@
         "types": "./dist/button.d.ts",
         "default": "./dist/button.js"
       }
+    },
+    "./input": {
+      "import": {
+        "types": "./dist/input.d.mts",
+        "default": "./dist/input.mjs"
+      },
+      "require": {
+        "types": "./dist/input.d.ts",
+        "default": "./dist/input.js"
+      }
+    },
+    "./label": {
+      "import": {
+        "types": "./dist/label.d.mts",
+        "default": "./dist/label.mjs"
+      },
+      "require": {
+        "types": "./dist/label.d.ts",
+        "default": "./dist/label.js"
+      }
     }
   },
   "scripts": { "build": "tsup", "dev": "tsup --watch", "typecheck": "tsc --noEmit", "test": "vitest run" },

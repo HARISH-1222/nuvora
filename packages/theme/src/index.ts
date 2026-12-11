@@ -17,4 +17,16 @@ export const ceibaTheme = {
     compoundVariants: [],
     defaultVariants: { variant: 'primary', size: 'md' },
   },
+  input: {
+    base: 'zodiacs-ceiba-input',
+    variants: {},
+    compoundVariants: [],
+    defaultVariants: {},
+  },
+  label: {
+    base: 'zodiacs-ceiba-label',
+    variants: {},
+    compoundVariants: [],
+    defaultVariants: {},
+  },
 } satisfies Partial<ThemeConfig>
