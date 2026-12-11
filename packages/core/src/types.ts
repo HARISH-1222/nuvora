@@ -47,6 +47,10 @@ export type ComponentKey =
   | 'select'
   | 'tabs'
   | 'card'
+  | 'radioGroup'
+  | 'selectableCard'
+  | 'slider'
+  | 'switch'
 
 // ============================================
 // CVA CONFIG SHAPE

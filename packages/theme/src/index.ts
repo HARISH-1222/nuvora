@@ -1,4 +1,4 @@
-import type { ThemeConfig } from '@zodiacs/core'
+import type { ThemeConfig } from '@napook/core'
 
 export const ceibaTheme = {
   button: {
@@ -26,6 +26,56 @@ export const ceibaTheme = {
   label: {
     base: 'zodiacs-ceiba-label',
     variants: {},
+    compoundVariants: [],
+    defaultVariants: {},
+  },
+  radioGroup: {
+    base: 'zodiacs-ceiba-radio-group',
+    variants: {
+      part: {
+        item: 'zodiacs-ceiba-radio-item',
+      },
+    },
+    compoundVariants: [],
+    defaultVariants: {},
+  },
+  selectableCard: {
+    base: 'zodiacs-ceiba-selectable-card',
+    variants: {},
+    compoundVariants: [],
+    defaultVariants: {},
+  },
+  slider: {
+    base: 'zodiacs-ceiba-slider',
+    variants: {
+      part: {
+        track: 'zodiacs-ceiba-slider-track',
+        range: 'zodiacs-ceiba-slider-range',
+        thumb: 'zodiacs-ceiba-slider-thumb',
+      },
+    },
+    compoundVariants: [],
+    defaultVariants: {},
+  },
+  switch: {
+    base: 'zodiacs-ceiba-switch',
+    variants: {
+      part: {
+        thumb: 'zodiacs-ceiba-switch-thumb',
+      },
+    },
+    compoundVariants: [],
+    defaultVariants: {},
+  },
+  dialog: {
+    base: 'zodiacs-ceiba-dialog',
+    variants: {
+      part: {
+        overlay: 'zodiacs-ceiba-dialog-overlay',
+        title: 'zodiacs-ceiba-dialog-title',
+        description: 'zodiacs-ceiba-dialog-description',
+      },
+    },
     compoundVariants: [],
     defaultVariants: {},
   },

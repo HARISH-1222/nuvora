@@ -8,5 +8,5 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   publicDir: 'src/styles',
-  external: ['react', 'react-dom', '@zodiacs/core', 'class-variance-authority'],
+  external: ['react', 'react-dom', '@napook/core', 'class-variance-authority'],
 })

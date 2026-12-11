@@ -1,0 +1,34 @@
+{
+  "name": "@napook/playground",
+  "license": "MIT",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A local interactive catalog for the Zodiacs components.",
+  "type": "module",
+  "bin": {
+    "zodiacs-playground": "./bin/serve.mjs"
+  },
+  "files": [
+    "bin",
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@napook/components": "workspace:*",
+    "@napook/core": "workspace:*",
+    "@napook/theme": "workspace:*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "^5.6.0",
+    "vite": "8.1.5"
+  }
+}

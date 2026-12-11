@@ -2,6 +2,12 @@
   --ceiba-font-display: "Fraunces", "Georgia", serif;
   --ceiba-font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --ceiba-focus-ring: oklch(0.55 0.06 148);
+  --ceiba-control-surface: oklch(0.995 0.004 85);
+  --ceiba-control-border: oklch(0.9 0.018 80);
+  --ceiba-control-text: oklch(0.27 0.018 70);
+  --ceiba-control-muted: oklch(0.51 0.022 72);
+  --ceiba-control-accent: oklch(0.62 0.075 145);
+  --ceiba-control-selected: oklch(0.945 0.028 132);
 }
 
 .zodiacs-ceiba-button {
@@ -78,7 +84,7 @@
 
 .zodiacs-ceiba-label,
 .zodiacs-ceiba-input {
-  --fg-neutral-prominent: oklch(0.27 0.018 70);
+  --fg-neutral-prominent: var(--ceiba-control-text);
   color: var(--fg-neutral-prominent);
 }
 
@@ -89,9 +95,9 @@
 }
 
 .zodiacs-ceiba-input {
-  --bg-neutral-subtle: oklch(0.995 0.004 85);
-  --control-border-secondary-idle: oklch(0.9 0.018 80);
-  --fg-neutral-subtle: oklch(0.51 0.022 72);
+  --bg-neutral-subtle: var(--ceiba-control-surface);
+  --control-border-secondary-idle: var(--ceiba-control-border);
+  --fg-neutral-subtle: var(--ceiba-control-muted);
   box-sizing: border-box;
   display: block;
   width: 100%;
@@ -119,4 +125,165 @@
 .zodiacs-ceiba-input:disabled {
   opacity: var(--control-opacity-disabled, 0.4);
   cursor: not-allowed;
+}
+
+.zodiacs-ceiba-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--zodiacs-space-2);
+}
+
+.zodiacs-ceiba-radio-group[data-orientation="vertical"] {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.zodiacs-ceiba-radio-item,
+.zodiacs-ceiba-selectable-card {
+  box-sizing: border-box;
+  border: 1px solid var(--ceiba-control-border);
+  background: var(--ceiba-control-surface);
+  color: var(--ceiba-control-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.zodiacs-ceiba-radio-item {
+  min-height: 2.5rem;
+  padding: var(--zodiacs-space-2) var(--zodiacs-space-4);
+  border-radius: var(--zodiacs-radius-pill);
+}
+
+.zodiacs-ceiba-selectable-card {
+  display: grid;
+  min-width: 8rem;
+  gap: var(--zodiacs-space-2);
+  padding: var(--zodiacs-space-4);
+  border-radius: var(--zodiacs-radius-2xl);
+  text-align: start;
+}
+
+.zodiacs-ceiba-radio-item[data-state="checked"],
+.zodiacs-ceiba-selectable-card[data-state="checked"] {
+  border-color: var(--ceiba-focus-ring);
+  background-color: var(--ceiba-control-selected);
+}
+
+.zodiacs-ceiba-slider {
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-height: 2rem;
+  width: 100%;
+  touch-action: none;
+  user-select: none;
+}
+
+.zodiacs-ceiba-slider-track {
+  position: relative;
+  flex: 1;
+  height: 0.375rem;
+  border-radius: var(--zodiacs-radius-pill);
+  background: var(--ceiba-control-border);
+}
+
+.zodiacs-ceiba-slider-range {
+  position: absolute;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--ceiba-control-accent);
+}
+
+.zodiacs-ceiba-slider-thumb,
+.zodiacs-ceiba-switch-thumb {
+  display: block;
+  box-sizing: border-box;
+  border-radius: var(--zodiacs-radius-pill);
+  background: var(--ceiba-control-surface);
+}
+
+.zodiacs-ceiba-slider-thumb {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid var(--ceiba-focus-ring);
+  cursor: grab;
+}
+
+.zodiacs-ceiba-switch {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 2.75rem;
+  height: 1.5rem;
+  padding: 0.125rem;
+  border: 1px solid var(--ceiba-control-muted);
+  border-radius: var(--zodiacs-radius-pill);
+  background: var(--ceiba-control-muted);
+  cursor: pointer;
+}
+
+.zodiacs-ceiba-switch[data-state="checked"] {
+  border-color: var(--ceiba-focus-ring);
+  background-color: var(--ceiba-focus-ring);
+}
+
+.zodiacs-ceiba-switch-thumb {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.zodiacs-ceiba-switch-thumb[data-state="checked"] {
+  margin-inline-start: auto;
+}
+
+.zodiacs-ceiba-radio-item:focus-visible,
+.zodiacs-ceiba-selectable-card:focus-visible,
+.zodiacs-ceiba-slider-thumb:focus-visible,
+.zodiacs-ceiba-switch:focus-visible {
+  outline: 2px solid var(--ceiba-focus-ring);
+  outline-offset: 2px;
+}
+
+.zodiacs-ceiba-radio-item[data-disabled],
+.zodiacs-ceiba-selectable-card[data-disabled],
+.zodiacs-ceiba-slider[data-disabled],
+.zodiacs-ceiba-switch[data-disabled] {
+  opacity: var(--control-opacity-disabled, 0.4);
+  cursor: not-allowed;
+}
+
+.zodiacs-ceiba-dialog-overlay {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  background: oklch(0.27 0.018 70 / 0.3);
+}
+
+.zodiacs-ceiba-dialog {
+  position: fixed;
+  z-index: 51;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  width: min(28rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: 1.5rem;
+  border: 1px solid var(--ceiba-control-border);
+  border-radius: var(--zodiacs-radius-2xl);
+  background: var(--ceiba-control-surface);
+  color: var(--ceiba-control-text);
+  box-shadow: var(--elevation-4);
+}
+
+.zodiacs-ceiba-dialog-title {
+  margin: 0;
+  font-family: var(--ceiba-font-display);
+  font-size: 1.25rem;
+}
+
+.zodiacs-ceiba-dialog-description {
+  margin-block: var(--zodiacs-space-2) var(--zodiacs-space-4);
+  color: var(--ceiba-control-muted);
 }

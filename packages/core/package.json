@@ -1,5 +1,6 @@
 {
-  "name": "@zodiacs/core",
+  "name": "@napook/core",
+  "license": "MIT",
   "version": "0.0.0",
   "private": true,
   "main": "./dist/index.js",

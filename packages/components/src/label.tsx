@@ -1,4 +1,4 @@
-import { useTheme } from '@zodiacs/core/theme'
+import { useTheme } from '@napook/core/theme'
 import { forwardRef, type ComponentPropsWithoutRef } from 'react'
 
 export type LabelProps = ComponentPropsWithoutRef<'label'>
