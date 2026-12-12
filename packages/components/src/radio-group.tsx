@@ -1,5 +1,5 @@
 import * as Radio from '@radix-ui/react-radio-group'
-import { useTheme } from '@napook/core/theme'
+import { useTheme } from '@nuvora/core/theme'
 import { forwardRef, type ComponentPropsWithoutRef, type ElementRef } from 'react'
 import { joinClasses } from './class-names'
 

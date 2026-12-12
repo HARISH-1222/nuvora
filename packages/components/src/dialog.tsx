@@ -1,5 +1,5 @@
 import * as DialogPrimitive from '@radix-ui/react-dialog'
-import { useTheme } from '@napook/core/theme'
+import { useTheme } from '@nuvora/core/theme'
 import { forwardRef, type ComponentPropsWithoutRef, type ElementRef } from 'react'
 import { joinClasses } from './class-names'
 

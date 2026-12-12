@@ -39,9 +39,9 @@ export const primitiveTokens = {
 
   /** Corner radii for controls, surfaces, and pill shapes. */
   radius: {
-    md: 'calc(var(--zodiacs-radius-lg) - 2px)',
+    md: 'calc(var(--nuvora-radius-lg) - 2px)',
     lg: '1rem',
-    '2xl': 'calc(var(--zodiacs-radius-lg) + 6px)',
+    '2xl': 'calc(var(--nuvora-radius-lg) + 6px)',
     pill: '999px',
   },
 

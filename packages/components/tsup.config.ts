@@ -17,5 +17,5 @@ export default defineConfig({
   splitting: true,
   sourcemap: true,
   clean: true,
-  external: ['react', 'react-dom', '@napook/core', '@napook/theme'],
+  external: ['react', 'react-dom', '@nuvora/core', '@nuvora/theme'],
 })

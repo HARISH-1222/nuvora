@@ -1,15 +1,15 @@
-# @napook/theme
+# @nuvora/theme
 
-The package exports `ceibaTheme` from [`src/index.ts`](./src/index.ts) and Ceiba CSS from `@napook/theme/styles.css`. The recipes tell components which CSS classes to apply. The source stylesheet lives in [`src/styles/styles.css`](./src/styles/styles.css) and the build copies it to `dist/styles.css`.
+The package exports `ceibaTheme` from [`src/index.ts`](./src/index.ts) and Ceiba CSS from `@nuvora/theme/styles.css`. The recipes tell components which CSS classes to apply. The source stylesheet lives in [`src/styles/styles.css`](./src/styles/styles.css) and the build copies it to `dist/styles.css`.
 
 ## Use the theme
 
 ```tsx
-import { ThemeProvider } from '@napook/core'
-import { Button } from '@napook/components'
-import { ceibaTheme } from '@napook/theme'
-import '@napook/core/styles.css'
-import '@napook/theme/styles.css'
+import { ThemeProvider } from '@nuvora/core'
+import { Button } from '@nuvora/components'
+import { ceibaTheme } from '@nuvora/theme'
+import '@nuvora/core/styles.css'
+import '@nuvora/theme/styles.css'
 
 export function Example() {
   return (

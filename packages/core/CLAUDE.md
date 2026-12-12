@@ -1,13 +1,13 @@
-# @napook/core
+# @nuvora/core
 
-Core owns design tokens, their generated stylesheet, and React theme context. It has no dependencies on other Zodiacs packages.
+Core owns design tokens, their generated stylesheet, and React theme context. It has no dependencies on other Nuvora packages.
 
 | Public entry | Purpose |
 | --- | --- |
-| `@napook/core` | Tokens, token types, `ThemeProvider`, `useTheme`, `themeManager`, and public theme types |
-| `@napook/core/tokens` | Primitive and semantic tokens and their types |
-| `@napook/core/theme` | Theme provider, hook, manager, and theme types |
-| `@napook/core/styles.css` | Generated `:root` custom properties for primitive and semantic tokens |
+| `@nuvora/core` | Tokens, token types, `ThemeProvider`, `useTheme`, `themeManager`, and public theme types |
+| `@nuvora/core/tokens` | Primitive and semantic tokens and their types |
+| `@nuvora/core/theme` | Theme provider, hook, manager, and theme types |
+| `@nuvora/core/styles.css` | Generated `:root` custom properties for primitive and semantic tokens |
 
 ## Change a token
 

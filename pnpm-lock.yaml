@@ -225,10 +225,10 @@ importers:
       '@types/react-dom':
         specifier: ^18.3.0
         version: 18.3.7(@types/react@18.3.32)
-      '@napook/core':
+      '@nuvora/core':
         specifier: workspace:*
         version: link:../core
-      '@napook/theme':
+      '@nuvora/theme':
         specifier: workspace:*
         version: link:../theme
       tsup:
@@ -274,13 +274,13 @@ importers:
       '@types/react-dom':
         specifier: ^18.3.0
         version: 18.3.7(@types/react@18.3.32)
-      '@napook/components':
+      '@nuvora/components':
         specifier: workspace:*
         version: link:../components
-      '@napook/core':
+      '@nuvora/core':
         specifier: workspace:*
         version: link:../core
-      '@napook/theme':
+      '@nuvora/theme':
         specifier: workspace:*
         version: link:../theme
       react:
@@ -311,7 +311,7 @@ importers:
       '@types/react-dom':
         specifier: ^18.3.0
         version: 18.3.7(@types/react@18.3.32)
-      '@napook/core':
+      '@nuvora/core':
         specifier: workspace:*
         version: link:../core
       class-variance-authority:

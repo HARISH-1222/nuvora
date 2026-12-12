@@ -1,10 +1,10 @@
-# @napook/components
+# @nuvora/components
 
 Components own React props, markup, and interaction behavior. They get visual classes from `useTheme(componentKey)`. Button, Input, and Label render native elements. Radio Group, Selectable Card, Slider, Switch, and Dialog use Radix primitives.
 
 ## Components and public imports
 
-Each row is exported from `@napook/components` and from its own subpath.
+Each row is exported from `@nuvora/components` and from its own subpath.
 
 | Component | Subpath | Contract |
 | --- | --- | --- |

@@ -9,7 +9,7 @@ function declarations<Key extends string>(
 }
 
 export const stylesheet = [
-  '/* Generated from the Zodiacs tokens. */',
+  '/* Generated from the Nuvora tokens. */',
   ':root {',
   ...declarations(primitiveTokens.accent, cssVars.accent),
   ...declarations(primitiveTokens.neutral, cssVars.neutral),

@@ -1,4 +1,4 @@
-# @napook/playground
+# @nuvora/playground
 
 The playground is an optional local component catalog. It renders the workspace library's real components and styles in an interactive React app. The CLI serves the built files on localhost.
 
@@ -18,6 +18,6 @@ pnpm typecheck
 node packages/playground/bin/serve.mjs --port 4177
 ```
 
-Open the printed URL. Try the changed example, copy its snippet, and check it at narrow and wide viewport sizes. For CLI or packaging changes, install a packed `@napook/playground` archive in a fresh directory and run `npx zodiacs-playground --port 4177`.
+Open the printed URL. Try the changed example, copy its snippet, and check it at narrow and wide viewport sizes. For CLI or packaging changes, install a packed `@nuvora/playground` archive in a fresh directory and run `npx nuvora-playground --port 4177`.
 
 [`bin/serve.mjs`](./bin/serve.mjs) serves the Vite build on `127.0.0.1`. The package includes the compiled assets and CLI. The Vite build dependencies remain development dependencies.

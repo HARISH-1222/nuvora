@@ -27,18 +27,18 @@ export const cssVars = {
   },
 
   spacing: {
-    1: '--zodiacs-space-1',
-    '1.5': '--zodiacs-space-1-5',
-    2: '--zodiacs-space-2',
-    3: '--zodiacs-space-3',
-    4: '--zodiacs-space-4',
+    1: '--nuvora-space-1',
+    '1.5': '--nuvora-space-1-5',
+    2: '--nuvora-space-2',
+    3: '--nuvora-space-3',
+    4: '--nuvora-space-4',
   },
 
   radius: {
-    md: '--zodiacs-radius-md',
-    lg: '--zodiacs-radius-lg',
-    '2xl': '--zodiacs-radius-2xl',
-    pill: '--zodiacs-radius-pill',
+    md: '--nuvora-radius-md',
+    lg: '--nuvora-radius-lg',
+    '2xl': '--nuvora-radius-2xl',
+    pill: '--nuvora-radius-pill',
   },
 
   // Core (spacing, typography scale)

@@ -1,5 +1,5 @@
 {
-  "name": "@napook/components",
+  "name": "@nuvora/components",
   "license": "MIT",
   "version": "0.1.0",
   "files": ["dist"],
@@ -105,16 +105,16 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "@napook/core": "workspace:*",
-    "@napook/theme": "workspace:*",
+    "@nuvora/core": "workspace:*",
+    "@nuvora/theme": "workspace:*",
     "react": ">=18.2.0",
     "react-dom": ">=18.2.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
-    "@napook/core": "workspace:*",
-    "@napook/theme": "workspace:*",
+    "@nuvora/core": "workspace:*",
+    "@nuvora/theme": "workspace:*",
     "tsup": "^8.2.0",
     "typescript": "^5.6.0",
     "vitest": "^2.0.0"

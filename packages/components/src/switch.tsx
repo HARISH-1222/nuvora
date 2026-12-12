@@ -1,5 +1,5 @@
 import * as SwitchPrimitive from '@radix-ui/react-switch'
-import { useTheme } from '@napook/core/theme'
+import { useTheme } from '@nuvora/core/theme'
 import { forwardRef, type ComponentPropsWithoutRef, type ElementRef } from 'react'
 import { joinClasses } from './class-names'
 

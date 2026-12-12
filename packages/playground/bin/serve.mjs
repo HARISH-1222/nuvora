@@ -10,7 +10,7 @@ const { values } = parseArgs({
 })
 
 if (values.help) {
-  console.log('Usage: zodiacs-playground [--port 4177]')
+  console.log('Usage: nuvora-playground [--port 4177]')
   process.exit(0)
 }
 
@@ -69,5 +69,5 @@ server.on('error', (error) => {
   process.exitCode = 1
 })
 server.listen(port, '127.0.0.1', () => {
-  console.log('Zodiacs Playground: http://127.0.0.1:' + server.address().port + '/')
+  console.log('Nuvora Playground: http://127.0.0.1:' + server.address().port + '/')
 })

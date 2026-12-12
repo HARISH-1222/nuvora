@@ -1,5 +1,5 @@
 {
-  "name": "@napook/theme",
+  "name": "@nuvora/theme",
   "license": "MIT",
   "version": "0.1.0",
   "files": ["dist"],
@@ -20,7 +20,7 @@
     "./styles.css": "./dist/styles.css"
   },
   "scripts": { "build": "tsup", "dev": "tsup --watch", "typecheck": "tsc --noEmit", "test": "vitest run" },
-  "peerDependencies": { "react": ">=18.2.0", "react-dom": ">=18.2.0", "@napook/core": "workspace:*" },
-  "devDependencies": {"@napook/core": "workspace:*", "tsup": "^8.2.0", "typescript": "^5.6.0", "vitest": "^2.0.0", "@types/react": "^18.3.0", "@types/react-dom": "^18.3.0", "class-variance-authority": "^0.7.0"},
+  "peerDependencies": { "react": ">=18.2.0", "react-dom": ">=18.2.0", "@nuvora/core": "workspace:*" },
+  "devDependencies": {"@nuvora/core": "workspace:*", "tsup": "^8.2.0", "typescript": "^5.6.0", "vitest": "^2.0.0", "@types/react": "^18.3.0", "@types/react-dom": "^18.3.0", "class-variance-authority": "^0.7.0"},
   "sideEffects": ["./dist/styles.css"]
 }

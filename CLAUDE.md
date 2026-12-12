@@ -1,15 +1,15 @@
-# Contributing to Zodiacs
+# Contributing to Nuvora
 
-Zodiacs is an MIT-licensed React design system. Ceiba is the first theme. The repository is named Zodiacs and the npm packages use the `@napook` scope. See the [README](./README.md) for installation, theming, and component examples.
+Nuvora is an MIT-licensed React design system. Ceiba is the first theme. The npm packages use the `@nuvora` scope. See the [README](./README.md) for installation, theming, and component examples.
 
 ## Packages
 
 | Package | What it owns |
 | --- | --- |
-| [`@napook/core`](./packages/core/CLAUDE.md) | Design tokens, generated CSS variables, and React theme context |
-| [`@napook/theme`](./packages/theme/CLAUDE.md) | Ceiba component recipes and CSS |
-| [`@napook/components`](./packages/components/CLAUDE.md) | Button, Input, Label, Radio Group, Selectable Card, Slider, Switch, and Dialog |
-| [`@napook/playground`](./packages/playground/CLAUDE.md) | Interactive examples with copyable JSX and a local CLI |
+| [`@nuvora/core`](./packages/core/CLAUDE.md) | Design tokens, generated CSS variables, and React theme context |
+| [`@nuvora/theme`](./packages/theme/CLAUDE.md) | Ceiba component recipes and CSS |
+| [`@nuvora/components`](./packages/components/CLAUDE.md) | Button, Input, Label, Radio Group, Selectable Card, Slider, Switch, and Dialog |
+| [`@nuvora/playground`](./packages/playground/CLAUDE.md) | Interactive examples with copyable JSX and a local CLI |
 
 The theme depends on core. Components use core at runtime and declare core and theme as peers. The playground builds against all three. Turborepo orders build tasks from the workspace dependencies.
 

@@ -3,7 +3,7 @@ import {
   Button, Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger,
   Input, Label, RadioGroup, RadioGroupItem, SelectableCard, Slider, Switch,
   type ButtonSize, type ButtonVariant,
-} from '@napook/components'
+} from '@nuvora/components'
 
 function ButtonExample() {
   const [variant, setVariant] = useState<ButtonVariant>('primary')
@@ -123,19 +123,19 @@ export interface Example {
 
 export const examples: Example[] = [
   { id: 'button', title: 'Button', description: 'Try the three variants, two sizes, and disabled state.', render: ButtonExample,
-    code: "import { Button } from '@napook/components/button'\n\n<Button variant=\"primary\" size=\"md\">\n  Save changes\n</Button>" },
+    code: "import { Button } from '@nuvora/components/button'\n\n<Button variant=\"primary\" size=\"md\">\n  Save changes\n</Button>" },
   { id: 'input', title: 'Input', description: 'Enter a number or click the label to focus the field.', render: InputExample,
-    code: "import { Input, Label } from '@napook/components'\n\n<Label htmlFor=\"width\">Width in inches</Label>\n<Input id=\"width\" type=\"number\" min={24} max={96}\n  defaultValue={60} />" },
+    code: "import { Input, Label } from '@nuvora/components'\n\n<Label htmlFor=\"width\">Width in inches</Label>\n<Input id=\"width\" type=\"number\" min={24} max={96}\n  defaultValue={60} />" },
   { id: 'label', title: 'Label', description: 'Connect the label to an input with matching identifiers.', render: LabelExample,
-    code: "import { Input, Label } from '@napook/components'\n\n<Label htmlFor=\"email\">Email address</Label>\n<Input id=\"email\" type=\"email\" />" },
+    code: "import { Input, Label } from '@nuvora/components'\n\n<Label htmlFor=\"email\">Email address</Label>\n<Input id=\"email\" type=\"email\" />" },
   { id: 'radio-group', title: 'Radio Group', description: 'Select one option with a click or the arrow keys.', render: RadioExample,
-    code: "import { RadioGroup, RadioGroupItem } from '@napook/components/radio-group'\n\n<RadioGroup aria-label=\"Size mode\" defaultValue=\"standard\">\n  <RadioGroupItem value=\"standard\">Standard</RadioGroupItem>\n  <RadioGroupItem value=\"custom\">Custom</RadioGroupItem>\n</RadioGroup>" },
+    code: "import { RadioGroup, RadioGroupItem } from '@nuvora/components/radio-group'\n\n<RadioGroup aria-label=\"Size mode\" defaultValue=\"standard\">\n  <RadioGroupItem value=\"standard\">Standard</RadioGroupItem>\n  <RadioGroupItem value=\"custom\">Custom</RadioGroupItem>\n</RadioGroup>" },
   { id: 'selectable-card', title: 'Selectable Card', description: 'Use cards as mutually exclusive options in a radio group.', render: CardExample,
-    code: "import { RadioGroup, SelectableCard } from '@napook/components'\n\n<RadioGroup aria-label=\"Mattress size\" defaultValue=\"queen\">\n  <SelectableCard value=\"queen\">Queen</SelectableCard>\n  <SelectableCard value=\"king\">King</SelectableCard>\n</RadioGroup>" },
+    code: "import { RadioGroup, SelectableCard } from '@nuvora/components'\n\n<RadioGroup aria-label=\"Mattress size\" defaultValue=\"queen\">\n  <SelectableCard value=\"queen\">Queen</SelectableCard>\n  <SelectableCard value=\"king\">King</SelectableCard>\n</RadioGroup>" },
   { id: 'slider', title: 'Slider', description: 'Choose a firmness level with the pointer or arrow keys.', render: SliderExample,
-    code: "import { Slider } from '@napook/components/slider'\n\n<Slider label=\"Firmness\" min={1} max={3} defaultValue={2} />" },
+    code: "import { Slider } from '@nuvora/components/slider'\n\n<Slider label=\"Firmness\" min={1} max={3} defaultValue={2} />" },
   { id: 'switch', title: 'Switch', description: 'Toggle an optional add-on with keyboard or pointer.', render: SwitchExample,
-    code: "import { Label, Switch } from '@napook/components'\n\n<Label htmlFor=\"pillows\">Add pillows</Label>\n<Switch id=\"pillows\" />" },
+    code: "import { Label, Switch } from '@nuvora/components'\n\n<Label htmlFor=\"pillows\">Add pillows</Label>\n<Switch id=\"pillows\" />" },
   { id: 'dialog', title: 'Dialog', description: 'Open the dialog and press Escape to return to the trigger.', render: DialogExample,
-    code: "import { Button, Dialog, DialogTrigger, DialogContent, DialogTitle,\n  DialogDescription, DialogClose } from '@napook/components'\n\n<Dialog>\n  <DialogTrigger asChild><Button>Material details</Button></DialogTrigger>\n  <DialogContent>\n    <DialogTitle>Material specifications</DialogTitle>\n    <DialogDescription>Natural cotton shell.</DialogDescription>\n    <DialogClose asChild><Button>Close</Button></DialogClose>\n  </DialogContent>\n</Dialog>" },
+    code: "import { Button, Dialog, DialogTrigger, DialogContent, DialogTitle,\n  DialogDescription, DialogClose } from '@nuvora/components'\n\n<Dialog>\n  <DialogTrigger asChild><Button>Material details</Button></DialogTrigger>\n  <DialogContent>\n    <DialogTitle>Material specifications</DialogTitle>\n    <DialogDescription>Natural cotton shell.</DialogDescription>\n    <DialogClose asChild><Button>Close</Button></DialogClose>\n  </DialogContent>\n</Dialog>" },
 ]

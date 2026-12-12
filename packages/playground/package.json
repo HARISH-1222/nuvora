@@ -1,11 +1,11 @@
 {
-  "name": "@napook/playground",
+  "name": "@nuvora/playground",
   "license": "MIT",
   "version": "0.1.0",
-  "description": "A local interactive catalog for the Zodiacs components.",
+  "description": "A local interactive catalog for the Nuvora components.",
   "type": "module",
   "bin": {
-    "zodiacs-playground": "./bin/serve.mjs"
+    "nuvora-playground": "./bin/serve.mjs"
   },
   "files": [
     "bin",
@@ -22,9 +22,9 @@
   "devDependencies": {
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
-    "@napook/components": "workspace:*",
-    "@napook/core": "workspace:*",
-    "@napook/theme": "workspace:*",
+    "@nuvora/components": "workspace:*",
+    "@nuvora/core": "workspace:*",
+    "@nuvora/theme": "workspace:*",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "typescript": "^5.6.0",

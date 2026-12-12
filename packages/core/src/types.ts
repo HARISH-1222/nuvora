@@ -10,7 +10,7 @@ import { BRAND_NAME, type Brand as BrandType } from './brand'
 
 /**
  * Supported brands.
- * - 'default': Generic brand shipped with zodiacs
+ * - 'default': Generic brand shipped with nuvora
  * - BRAND_NAME: Ceiba brand (name not finalized — change in brand.ts)
  * Add new brands here + in theme package registry.
  */

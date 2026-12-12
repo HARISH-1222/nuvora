@@ -1,9 +1,9 @@
 import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ThemeProvider } from '@napook/core'
-import { ceibaTheme } from '@napook/theme'
-import '@napook/core/styles.css'
-import '@napook/theme/styles.css'
+import { ThemeProvider } from '@nuvora/core'
+import { ceibaTheme } from '@nuvora/theme'
+import '@nuvora/core/styles.css'
+import '@nuvora/theme/styles.css'
 import { examples } from './examples'
 import './styles.css'
 
@@ -25,7 +25,7 @@ function Playground() {
     <div className="playground">
       <aside className="playground-sidebar">
         <a className="playground-skip" href="#example">Skip to example</a>
-        <header><strong>Zodiacs</strong><span>Component playground</span></header>
+        <header><strong>Nuvora</strong><span>Component playground</span></header>
         <nav aria-label="Components">
           {examples.map((item) => (
             <button type="button" key={item.id} aria-current={item.id === example.id ? 'true' : undefined} onClick={() => {
