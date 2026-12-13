@@ -2,4 +2,9 @@
 
 Explore Nuvora components in a local browser. Choose a component to try its live example and copy its JSX.
 
-With the playground package installed, run `npx nuvora-playground --port 4177` and open the address it prints. The command listens on localhost. Press Ctrl+C to stop it.
+```sh
+npm install -D @nuvora/playground
+npx nuvora-playground --port 4177
+```
+
+Open the localhost address the command prints. Press Ctrl+C to stop the server. For development from the source repository, see the [Nuvora playground guide](https://github.com/HARISH-1222/nuvora#local-playground).

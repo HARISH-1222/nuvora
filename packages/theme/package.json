@@ -1,7 +1,10 @@
 {
   "name": "@nuvora/theme",
   "license": "MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "description": "Ceiba theme recipes and component styles for Nuvora.",
+  "keywords": ["nuvora", "design-system", "theme", "theming", "css", "react"],
+  "repository": {"type": "git", "url": "git+https://github.com/HARISH-1222/nuvora.git", "directory": "packages/theme"},
   "files": ["dist"],
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

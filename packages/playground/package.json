@@ -1,8 +1,10 @@
 {
   "name": "@nuvora/playground",
   "license": "MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A local interactive catalog for the Nuvora components.",
+  "keywords": ["nuvora", "design-system", "react", "component-playground", "component-catalog", "cli"],
+  "repository": {"type": "git", "url": "git+https://github.com/HARISH-1222/nuvora.git", "directory": "packages/playground"},
   "type": "module",
   "bin": {
     "nuvora-playground": "./bin/serve.mjs"

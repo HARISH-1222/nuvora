@@ -2,7 +2,7 @@
 
 Nuvora is a themeable React component library built from the reusable patterns in the Ceiba storefront. It provides shared design tokens, a Ceiba theme, and accessible building blocks for actions, forms, and dialogs.
 
-The first public npm release is in preparation. You can try the library today using local package archives.
+Nuvora is available on npm under the [@nuvora scope](https://www.npmjs.com/org/nuvora).
 
 ## Packages
 
@@ -11,10 +11,15 @@ The first public npm release is in preparation. You can try the library today us
 | [`@nuvora/core`](./packages/core) | Primitive and semantic tokens, generated CSS variables, `ThemeProvider`, and `useTheme` |
 | [`@nuvora/theme`](./packages/theme) | The `ceibaTheme` recipes and the stylesheet for Ceiba's appearance |
 | [`@nuvora/components`](./packages/components) | React components with native HTML and Radix behavior |
+| [`@nuvora/playground`](./packages/playground) | Optional local component catalog and CLI |
 
 ## Quick start
 
-Use these packages in a React app with a bundler that supports CSS imports. Once the packages are public, install all three together with `npm install @nuvora/core @nuvora/theme @nuvora/components`. For a local build, use the package archives described below.
+Use these packages in a React app with a bundler that supports CSS imports.
+
+```sh
+npm install @nuvora/core @nuvora/theme @nuvora/components
+```
 
 Load the core stylesheet for shared CSS variables, then the theme stylesheet for Ceiba's component styles. Pass `ceibaTheme` to `ThemeProvider` so the components inside it can read their styling recipes.
 
@@ -101,7 +106,14 @@ The Ceiba stylesheet declares Fraunces and DM Sans font stacks. Load those fonts
 
 ## Local playground
 
-The [component playground](./packages/playground) has runnable examples and copyable code for the current components. From the repository root, build the workspace and start its local server:
+The [component playground](./packages/playground) has runnable examples and copyable code for the current components. Install and start it in your project.
+
+```sh
+npm install -D @nuvora/playground
+npx nuvora-playground --port 4177
+```
+
+If you are working in the source repository, build the workspace and start the local server.
 
 ```sh
 pnpm build
@@ -120,7 +132,7 @@ pnpm build
 pnpm typecheck
 ```
 
-To try the packages in a separate React app before release, build the workspace and make one archive per package:
+To test unreleased changes in a separate React app, build the workspace and make one archive per package.
 
 ```sh
 pack_dir="$(mktemp -d)"

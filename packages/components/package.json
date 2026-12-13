@@ -1,7 +1,10 @@
 {
   "name": "@nuvora/components",
   "license": "MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "description": "Themeable React components built on native HTML and Radix primitives.",
+  "keywords": ["nuvora", "design-system", "react", "ui-components", "radix-ui", "typescript"],
+  "repository": {"type": "git", "url": "git+https://github.com/HARISH-1222/nuvora.git", "directory": "packages/components"},
   "files": ["dist"],
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

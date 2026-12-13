@@ -1,7 +1,10 @@
 {
   "name": "@nuvora/core",
   "license": "MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "description": "Design tokens, CSS custom properties, and React theme context for Nuvora.",
+  "keywords": ["nuvora", "design-system", "design-tokens", "theming", "react", "typescript"],
+  "repository": {"type": "git", "url": "git+https://github.com/HARISH-1222/nuvora.git", "directory": "packages/core"},
   "files": ["dist"],
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
